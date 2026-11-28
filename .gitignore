@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Secrets & local config
+.env
+.streamlit/secrets.toml
+.claude/settings.local.json
+
+# Local caches / logs
+.cache/
+results/.*.log
+*.log
+.DS_Store
+.ipynb_checkpoints/

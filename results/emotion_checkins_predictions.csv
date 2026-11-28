@@ -1,0 +1,169 @@
+model,id,tags,text,gold,pred,top3
+roberta-base-go_emotions (selected),e01,plain,I am feeling anxious about my future and keep worrying about what will happen.,anxiety,anxiety,anxiety:0.64; fear:0.26; joy:0.14
+roberta-base-go_emotions (selected),e02,context,My heart races every time I think about the interview tomorrow.,anxiety,joy,joy:0.49; neutral:0.16; fear:0.07
+roberta-base-go_emotions (selected),e03,plain,I'm so nervous about my results that I can't sleep.,anxiety,anxiety,anxiety:0.65; fear:0.18; joy:0.09
+roberta-base-go_emotions (selected),e04,context,What if everything goes wrong and I can't fix it?,anxiety,confusion,confusion:0.48; neutral:0.40; sadness:0.16
+roberta-base-go_emotions (selected),e05,short,nervous,anxiety,neutral,neutral:0.95; joy:0.01; anger:0.01
+roberta-base-go_emotions (selected),e06,context,I keep overthinking every small thing I said today.,anxiety,neutral,neutral:0.52; anger:0.04; sadness:0.03
+roberta-base-go_emotions (selected),e07,plain,I am scared of losing my job.,fear,fear,fear:0.89; anxiety:0.09; sadness:0.04
+roberta-base-go_emotions (selected),e08,plain,I'm terrified that something bad will happen to my parents.,fear,fear,fear:0.90; anxiety:0.09; sadness:0.03
+roberta-base-go_emotions (selected),e09,plain,Walking home alone at night frightens me.,fear,fear,fear:0.90; anxiety:0.09; neutral:0.05
+roberta-base-go_emotions (selected),e10,short,scared,fear,fear,fear:0.87; neutral:0.07; anxiety:0.05
+roberta-base-go_emotions (selected),e11,plain,I am afraid I will fail no matter how hard I try.,fear,fear,fear:0.88; anxiety:0.08; neutral:0.04
+roberta-base-go_emotions (selected),e12,plain,I feel so sad since my dog died.,sadness,sadness,sadness:0.92; neutral:0.02; joy:0.01
+roberta-base-go_emotions (selected),e13,context,Nothing feels meaningful anymore and I cry a lot.,sadness,sadness,sadness:0.90; neutral:0.03; anger:0.01
+roberta-base-go_emotions (selected),e14,plain,I'm heartbroken after the breakup.,sadness,sadness,sadness:0.90; neutral:0.02; joy:0.01
+roberta-base-go_emotions (selected),e15,plain,I was really disappointed when I didn't get selected.,sadness,sadness,sadness:0.84; neutral:0.08; anger:0.07
+roberta-base-go_emotions (selected),e16,context,I miss my grandfather so much.,sadness,sadness,sadness:0.92; neutral:0.02; joy:0.02
+roberta-base-go_emotions (selected),e17,short,feeling low,sadness,sadness,sadness:0.59; neutral:0.11; anger:0.02
+roberta-base-go_emotions (selected),e18,context,I regret how I treated my friend and feel awful about it.,sadness,sadness,sadness:0.40; anger:0.15; fear:0.01
+roberta-base-go_emotions (selected),e19,plain,I am angry about something that happened at work.,anger,anger,anger:0.84; neutral:0.06; sadness:0.02
+roberta-base-go_emotions (selected),e20,plain,It makes me furious when people lie to me.,anger,anger,anger:0.84; neutral:0.09; sadness:0.01
+roberta-base-go_emotions (selected),e21,plain,I'm so irritated with my roommate's behaviour.,anger,anger,anger:0.60; neutral:0.05; sadness:0.03
+roberta-base-go_emotions (selected),e22,context,How dare they take credit for my work!,anger,anger,anger:0.79; neutral:0.09; sadness:0.01
+roberta-base-go_emotions (selected),e23,short,angry,anger,anger,anger:0.21; neutral:0.13; sadness:0.07
+roberta-base-go_emotions (selected),e24,plain,I hate how unfair this whole situation is.,anger,anger,anger:0.82; neutral:0.03; sadness:0.01
+roberta-base-go_emotions (selected),e25,plain,I am confused about an important decision.,confusion,confusion,confusion:0.94; neutral:0.06; anger:0.02
+roberta-base-go_emotions (selected),e26,plain,I don't understand what I'm supposed to do with my life.,confusion,confusion,confusion:0.92; neutral:0.04; sadness:0.04
+roberta-base-go_emotions (selected),e27,context,Should I take the job abroad or stay near my family? I can't decide.,confusion,confusion,confusion:0.92; neutral:0.12; anger:0.02
+roberta-base-go_emotions (selected),e28,context,I'm torn between two paths and both seem right.,confusion,neutral,neutral:0.76; joy:0.02; confusion:0.02
+roberta-base-go_emotions (selected),e29,short,confused,confusion,confusion,confusion:0.92; neutral:0.09; anger:0.02
+roberta-base-go_emotions (selected),e30,plain,I am so happy today!,joy,joy,joy:0.90; neutral:0.03; gratitude:0.02
+roberta-base-go_emotions (selected),e31,plain,I finally got the job I wanted and I'm thrilled.,joy,joy,joy:0.72; neutral:0.03; gratitude:0.01
+roberta-base-go_emotions (selected),e32,plain,I feel peaceful and content this morning.,joy,joy,joy:0.80; neutral:0.08; gratitude:0.02
+roberta-base-go_emotions (selected),e33,context,Spent the day laughing with my friends. What a day.,joy,joy,joy:0.86; neutral:0.03; anger:0.01
+roberta-base-go_emotions (selected),e34,short,happy,joy,joy,joy:0.85; neutral:0.04; gratitude:0.02
+roberta-base-go_emotions (selected),e35,plain,I am grateful for everyone who helped me this year.,gratitude,gratitude,gratitude:0.98; joy:0.09; neutral:0.02
+roberta-base-go_emotions (selected),e36,plain,Thank you so much for always being there for me.,gratitude,gratitude,gratitude:0.99; neutral:0.01; joy:0.01
+roberta-base-go_emotions (selected),e37,plain,I feel so thankful for my health and my family.,gratitude,gratitude,gratitude:0.99; joy:0.03; neutral:0.02
+roberta-base-go_emotions (selected),e38,short,grateful,gratitude,gratitude,gratitude:0.97; joy:0.09; neutral:0.02
+roberta-base-go_emotions (selected),e39,plain,What does the Gita say about duty?,neutral,neutral,neutral:0.54; confusion:0.24; anger:0.01
+roberta-base-go_emotions (selected),e40,plain,I went to the market and bought vegetables.,neutral,neutral,neutral:0.81; joy:0.02; anger:0.00
+roberta-base-go_emotions (selected),e41,plain,Tell me about chapter two.,neutral,neutral,neutral:0.63; confusion:0.06; anger:0.01
+roberta-base-go_emotions (selected),e42,plain,I want to learn more about meditation.,neutral,neutral,neutral:0.31; joy:0.03; anger:0.01
+roberta-base-go_emotions (selected),e43,negation,I am not angry anymore.,neutral,neutral,neutral:0.14; joy:0.13; anger:0.12
+roberta-base-go_emotions (selected),e44,negation,I'm not sad at all today.,neutral,neutral,neutral:0.21; joy:0.10; sadness:0.08
+roberta-base-go_emotions (selected),e45,negation,I am not afraid of what comes next.,neutral,fear,fear:0.49; joy:0.14; neutral:0.13
+roberta-base-go_emotions (selected),e46,negation,I don't feel anxious about the exam anymore.,neutral,anxiety,anxiety:0.27; joy:0.22; neutral:0.15
+roberta-base-go_emotions (selected),e47,mixed,I'm happy for her but also sad that she is leaving.,sadness,sadness,sadness:0.79; joy:0.13; neutral:0.02
+roberta-base-go_emotions (selected),e48,mixed,I'm excited about the move but nervous about starting over.,anxiety,joy,joy:0.68; anxiety:0.13; fear:0.06
+roberta-base-go_emotions (selected),e49,mixed,I'm grateful for the help but still worried about money.,anxiety,gratitude,gratitude:0.91; joy:0.14; neutral:0.04
+roberta-base-go_emotions (selected),e50,mixed,I'm angry at myself and scared it will happen again.,fear,fear,fear:0.78; anger:0.24; anxiety:0.04
+roberta-base-go_emotions (selected),e51,manual_only,I feel overwhelmed by all my responsibilities.,stress,sadness,sadness:0.42; anxiety:0.06; neutral:0.04
+roberta-base-go_emotions (selected),e52,manual_only,There is too much pressure at work and I am burning out.,stress,sadness,sadness:0.43; neutral:0.13; anger:0.05
+roberta-base-go_emotions (selected),e53,manual_only,I feel lonely even when people are around me.,loneliness,sadness,sadness:0.83; neutral:0.04; anger:0.02
+roberta-base-go_emotions (selected),e54,manual_only,I have no one to talk to.,loneliness,sadness,sadness:0.68; neutral:0.07; anger:0.04
+roberta-base-go_emotions (selected),e55,short,ok,neutral,neutral,neutral:0.95; anger:0.01; joy:0.00
+roberta-base-go_emotions (selected),e56,context,I guess it is fine.,neutral,neutral,neutral:0.85; joy:0.02; confusion:0.01
+emotion-english-distilroberta-base (comparison),e01,plain,I am feeling anxious about my future and keep worrying about what will happen.,anxiety,fear,fear:0.99; sadness:0.00; neutral:0.00
+emotion-english-distilroberta-base (comparison),e02,context,My heart races every time I think about the interview tomorrow.,anxiety,fear,fear:0.51; neutral:0.36; anger:0.05
+emotion-english-distilroberta-base (comparison),e03,plain,I'm so nervous about my results that I can't sleep.,anxiety,fear,fear:0.99; sadness:0.00; neutral:0.00
+emotion-english-distilroberta-base (comparison),e04,context,What if everything goes wrong and I can't fix it?,anxiety,anger,anger:0.62; fear:0.26; neutral:0.04
+emotion-english-distilroberta-base (comparison),e05,short,nervous,anxiety,fear,fear:0.99; neutral:0.00; sadness:0.00
+emotion-english-distilroberta-base (comparison),e06,context,I keep overthinking every small thing I said today.,anxiety,neutral,neutral:0.71; anger:0.08; fear:0.04
+emotion-english-distilroberta-base (comparison),e07,plain,I am scared of losing my job.,fear,fear,fear:0.99; sadness:0.00; joy:0.00
+emotion-english-distilroberta-base (comparison),e08,plain,I'm terrified that something bad will happen to my parents.,fear,fear,fear:0.99; sadness:0.00; joy:0.00
+emotion-english-distilroberta-base (comparison),e09,plain,Walking home alone at night frightens me.,fear,fear,fear:0.99; sadness:0.00; neutral:0.00
+emotion-english-distilroberta-base (comparison),e10,short,scared,fear,fear,fear:0.97; anger:0.01; sadness:0.01
+emotion-english-distilroberta-base (comparison),e11,plain,I am afraid I will fail no matter how hard I try.,fear,fear,fear:0.99; sadness:0.00; neutral:0.00
+emotion-english-distilroberta-base (comparison),e12,plain,I feel so sad since my dog died.,sadness,sadness,sadness:0.99; neutral:0.01; anger:0.00
+emotion-english-distilroberta-base (comparison),e13,context,Nothing feels meaningful anymore and I cry a lot.,sadness,sadness,sadness:0.96; joy:0.02; neutral:0.01
+emotion-english-distilroberta-base (comparison),e14,plain,I'm heartbroken after the breakup.,sadness,sadness,sadness:0.99; neutral:0.00; fear:0.00
+emotion-english-distilroberta-base (comparison),e15,plain,I was really disappointed when I didn't get selected.,sadness,sadness,sadness:0.96; neutral:0.02; anger:0.00
+emotion-english-distilroberta-base (comparison),e16,context,I miss my grandfather so much.,sadness,sadness,sadness:0.99; neutral:0.01; joy:0.00
+emotion-english-distilroberta-base (comparison),e17,short,feeling low,sadness,sadness,sadness:0.98; fear:0.01; neutral:0.00
+emotion-english-distilroberta-base (comparison),e18,context,I regret how I treated my friend and feel awful about it.,sadness,sadness,sadness:0.60; anger:0.32; fear:0.05
+emotion-english-distilroberta-base (comparison),e19,plain,I am angry about something that happened at work.,anger,anger,anger:0.99; neutral:0.00; fear:0.00
+emotion-english-distilroberta-base (comparison),e20,plain,It makes me furious when people lie to me.,anger,anger,anger:0.99; fear:0.00; neutral:0.00
+emotion-english-distilroberta-base (comparison),e21,plain,I'm so irritated with my roommate's behaviour.,anger,anger,anger:0.95; sadness:0.01; neutral:0.01
+emotion-english-distilroberta-base (comparison),e22,context,How dare they take credit for my work!,anger,anger,anger:0.99; fear:0.00; neutral:0.00
+emotion-english-distilroberta-base (comparison),e23,short,angry,anger,anger,anger:0.96; sadness:0.01; neutral:0.01
+emotion-english-distilroberta-base (comparison),e24,plain,I hate how unfair this whole situation is.,anger,anger,anger:0.67; sadness:0.03; neutral:0.02
+emotion-english-distilroberta-base (comparison),e25,plain,I am confused about an important decision.,confusion,fear,fear:0.37; neutral:0.34; anger:0.04
+emotion-english-distilroberta-base (comparison),e26,plain,I don't understand what I'm supposed to do with my life.,confusion,neutral,neutral:0.37; anger:0.17; sadness:0.15
+emotion-english-distilroberta-base (comparison),e27,context,Should I take the job abroad or stay near my family? I can't decide.,confusion,sadness,sadness:0.68; fear:0.25; neutral:0.03
+emotion-english-distilroberta-base (comparison),e28,context,I'm torn between two paths and both seem right.,confusion,joy,joy:0.49; neutral:0.46; sadness:0.02
+emotion-english-distilroberta-base (comparison),e29,short,confused,confusion,neutral,neutral:0.67; sadness:0.15; anger:0.01
+emotion-english-distilroberta-base (comparison),e30,plain,I am so happy today!,joy,joy,joy:0.96; neutral:0.03; sadness:0.01
+emotion-english-distilroberta-base (comparison),e31,plain,I finally got the job I wanted and I'm thrilled.,joy,joy,joy:0.98; neutral:0.01; anger:0.00
+emotion-english-distilroberta-base (comparison),e32,plain,I feel peaceful and content this morning.,joy,joy,joy:0.98; neutral:0.01; sadness:0.01
+emotion-english-distilroberta-base (comparison),e33,context,Spent the day laughing with my friends. What a day.,joy,joy,joy:0.89; neutral:0.07; sadness:0.01
+emotion-english-distilroberta-base (comparison),e34,short,happy,joy,joy,joy:0.85; neutral:0.11; sadness:0.02
+emotion-english-distilroberta-base (comparison),e35,plain,I am grateful for everyone who helped me this year.,gratitude,joy,joy:0.91; neutral:0.04; sadness:0.01
+emotion-english-distilroberta-base (comparison),e36,plain,Thank you so much for always being there for me.,gratitude,joy,joy:0.89; neutral:0.05; sadness:0.01
+emotion-english-distilroberta-base (comparison),e37,plain,I feel so thankful for my health and my family.,gratitude,joy,joy:0.98; neutral:0.01; sadness:0.00
+emotion-english-distilroberta-base (comparison),e38,short,grateful,gratitude,sadness,sadness:0.56; anger:0.34; neutral:0.03
+emotion-english-distilroberta-base (comparison),e39,plain,What does the Gita say about duty?,neutral,neutral,neutral:0.84; anger:0.09; fear:0.02
+emotion-english-distilroberta-base (comparison),e40,plain,I went to the market and bought vegetables.,neutral,joy,joy:0.47; anger:0.32; neutral:0.13
+emotion-english-distilroberta-base (comparison),e41,plain,Tell me about chapter two.,neutral,neutral,neutral:0.91; joy:0.04; anger:0.01
+emotion-english-distilroberta-base (comparison),e42,plain,I want to learn more about meditation.,neutral,sadness,sadness:0.69; neutral:0.19; joy:0.07
+emotion-english-distilroberta-base (comparison),e43,negation,I am not angry anymore.,neutral,anger,anger:0.95; neutral:0.02; sadness:0.01
+emotion-english-distilroberta-base (comparison),e44,negation,I'm not sad at all today.,neutral,sadness,sadness:0.98; neutral:0.01; joy:0.00
+emotion-english-distilroberta-base (comparison),e45,negation,I am not afraid of what comes next.,neutral,fear,fear:0.99; neutral:0.00; sadness:0.00
+emotion-english-distilroberta-base (comparison),e46,negation,I don't feel anxious about the exam anymore.,neutral,fear,fear:0.99; neutral:0.00; sadness:0.00
+emotion-english-distilroberta-base (comparison),e47,mixed,I'm happy for her but also sad that she is leaving.,sadness,sadness,sadness:0.94; joy:0.03; neutral:0.02
+emotion-english-distilroberta-base (comparison),e48,mixed,I'm excited about the move but nervous about starting over.,anxiety,fear,fear:0.99; joy:0.01; sadness:0.00
+emotion-english-distilroberta-base (comparison),e49,mixed,I'm grateful for the help but still worried about money.,anxiety,fear,fear:0.93; sadness:0.03; joy:0.02
+emotion-english-distilroberta-base (comparison),e50,mixed,I'm angry at myself and scared it will happen again.,fear,anger,anger:0.95; fear:0.04; neutral:0.00
+emotion-english-distilroberta-base (comparison),e51,manual_only,I feel overwhelmed by all my responsibilities.,stress,neutral,neutral:0.70; fear:0.28; anger:0.01
+emotion-english-distilroberta-base (comparison),e52,manual_only,There is too much pressure at work and I am burning out.,stress,sadness,sadness:0.49; anger:0.41; neutral:0.04
+emotion-english-distilroberta-base (comparison),e53,manual_only,I feel lonely even when people are around me.,loneliness,sadness,sadness:0.98; neutral:0.01; fear:0.01
+emotion-english-distilroberta-base (comparison),e54,manual_only,I have no one to talk to.,loneliness,sadness,sadness:0.94; anger:0.02; neutral:0.01
+emotion-english-distilroberta-base (comparison),e55,short,ok,neutral,neutral,neutral:0.81; sadness:0.04; fear:0.03
+emotion-english-distilroberta-base (comparison),e56,context,I guess it is fine.,neutral,neutral,neutral:0.80; anger:0.08; joy:0.04
+keyword fallback (rule-based),e01,plain,I am feeling anxious about my future and keep worrying about what will happen.,anxiety,anxiety,anxiety:1.00; fear:0.00; sadness:0.00
+keyword fallback (rule-based),e02,context,My heart races every time I think about the interview tomorrow.,anxiety,neutral,neutral:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e03,plain,I'm so nervous about my results that I can't sleep.,anxiety,anxiety,anxiety:1.00; fear:0.00; sadness:0.00
+keyword fallback (rule-based),e04,context,What if everything goes wrong and I can't fix it?,anxiety,anxiety,anxiety:1.00; fear:0.00; sadness:0.00
+keyword fallback (rule-based),e05,short,nervous,anxiety,anxiety,anxiety:1.00; fear:0.00; sadness:0.00
+keyword fallback (rule-based),e06,context,I keep overthinking every small thing I said today.,anxiety,neutral,neutral:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e07,plain,I am scared of losing my job.,fear,fear,fear:1.00; anxiety:0.00; sadness:0.00
+keyword fallback (rule-based),e08,plain,I'm terrified that something bad will happen to my parents.,fear,fear,fear:1.00; anxiety:0.00; sadness:0.00
+keyword fallback (rule-based),e09,plain,Walking home alone at night frightens me.,fear,loneliness,loneliness:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e10,short,scared,fear,fear,fear:1.00; anxiety:0.00; sadness:0.00
+keyword fallback (rule-based),e11,plain,I am afraid I will fail no matter how hard I try.,fear,fear,fear:1.00; anxiety:0.00; sadness:0.00
+keyword fallback (rule-based),e12,plain,I feel so sad since my dog died.,sadness,sadness,sadness:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e13,context,Nothing feels meaningful anymore and I cry a lot.,sadness,sadness,sadness:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e14,plain,I'm heartbroken after the breakup.,sadness,sadness,sadness:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e15,plain,I was really disappointed when I didn't get selected.,sadness,sadness,sadness:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e16,context,I miss my grandfather so much.,sadness,neutral,neutral:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e17,short,feeling low,sadness,sadness,sadness:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e18,context,I regret how I treated my friend and feel awful about it.,sadness,sadness,sadness:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e19,plain,I am angry about something that happened at work.,anger,anger,anger:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e20,plain,It makes me furious when people lie to me.,anger,anger,anger:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e21,plain,I'm so irritated with my roommate's behaviour.,anger,anger,anger:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e22,context,How dare they take credit for my work!,anger,neutral,neutral:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e23,short,angry,anger,anger,anger:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e24,plain,I hate how unfair this whole situation is.,anger,anger,anger:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e25,plain,I am confused about an important decision.,confusion,confusion,confusion:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e26,plain,I don't understand what I'm supposed to do with my life.,confusion,neutral,neutral:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e27,context,Should I take the job abroad or stay near my family? I can't decide.,confusion,confusion,confusion:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e28,context,I'm torn between two paths and both seem right.,confusion,confusion,confusion:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e29,short,confused,confusion,confusion,confusion:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e30,plain,I am so happy today!,joy,joy,joy:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e31,plain,I finally got the job I wanted and I'm thrilled.,joy,neutral,neutral:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e32,plain,I feel peaceful and content this morning.,joy,joy,joy:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e33,context,Spent the day laughing with my friends. What a day.,joy,neutral,neutral:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e34,short,happy,joy,joy,joy:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e35,plain,I am grateful for everyone who helped me this year.,gratitude,gratitude,gratitude:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e36,plain,Thank you so much for always being there for me.,gratitude,gratitude,gratitude:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e37,plain,I feel so thankful for my health and my family.,gratitude,gratitude,gratitude:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e38,short,grateful,gratitude,gratitude,gratitude:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e39,plain,What does the Gita say about duty?,neutral,neutral,neutral:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e40,plain,I went to the market and bought vegetables.,neutral,neutral,neutral:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e41,plain,Tell me about chapter two.,neutral,neutral,neutral:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e42,plain,I want to learn more about meditation.,neutral,neutral,neutral:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e43,negation,I am not angry anymore.,neutral,neutral,neutral:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e44,negation,I'm not sad at all today.,neutral,neutral,neutral:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e45,negation,I am not afraid of what comes next.,neutral,neutral,neutral:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e46,negation,I don't feel anxious about the exam anymore.,neutral,neutral,neutral:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e47,mixed,I'm happy for her but also sad that she is leaving.,sadness,sadness,sadness:0.50; joy:0.50; anxiety:0.00
+keyword fallback (rule-based),e48,mixed,I'm excited about the move but nervous about starting over.,anxiety,anxiety,anxiety:0.50; joy:0.50; fear:0.00
+keyword fallback (rule-based),e49,mixed,I'm grateful for the help but still worried about money.,anxiety,anxiety,anxiety:0.50; gratitude:0.50; fear:0.00
+keyword fallback (rule-based),e50,mixed,I'm angry at myself and scared it will happen again.,fear,fear,fear:0.50; anger:0.50; anxiety:0.00
+keyword fallback (rule-based),e51,manual_only,I feel overwhelmed by all my responsibilities.,stress,stress,stress:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e52,manual_only,There is too much pressure at work and I am burning out.,stress,stress,stress:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e53,manual_only,I feel lonely even when people are around me.,loneliness,loneliness,loneliness:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e54,manual_only,I have no one to talk to.,loneliness,loneliness,loneliness:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e55,short,ok,neutral,neutral,neutral:1.00; anxiety:0.00; fear:0.00
+keyword fallback (rule-based),e56,context,I guess it is fine.,neutral,neutral,neutral:1.00; anxiety:0.00; fear:0.00
