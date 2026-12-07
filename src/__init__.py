@@ -1,0 +1,1 @@
+"""GitaEmotionRecommender core package."""

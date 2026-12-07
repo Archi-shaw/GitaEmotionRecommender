@@ -1,0 +1,16 @@
+# PyTorch: on Linux x86_64 + Python 3.12 (Streamlit Community Cloud, Docker) install the small CPU-only wheel
+# by direct URL. A direct URL (instead of --extra-index-url) works with both pip and uv; uv's default
+# index strategy cannot mix the PyTorch index with PyPI. Other platforms get the regular PyPI wheel.
+torch @ https://download.pytorch.org/whl/cpu/torch-2.15.0%2Bcpu-cp312-cp312-manylinux_2_28_x86_64.whl ; sys_platform == "linux" and platform_machine == "x86_64" and python_version == "3.12"
+torch==2.15.0 ; sys_platform != "linux" or platform_machine != "x86_64" or python_version != "3.12"
+
+streamlit==1.67.0
+sentence-transformers==6.3.0
+transformers==5.24.1
+huggingface_hub==2.5.0
+numpy==2.5.5
+pandas==3.1.1
+pyarrow==26.0.1
+
+# Optional: grounded LLM reflection notes (used only when ANTHROPIC_API_KEY is set)
+anthropic==2.14.0

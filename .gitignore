@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Secrets & local config
+.env
+.streamlit/secrets.toml
+.claude/settings.local.json
+
+# Local caches / logs
+.cache/
+results/.*.log
+*.log
+.DS_Store
+.ipynb_checkpoints/
+
+# Local editor / agent tooling
+.claude/
+
+# Python generated files
+.venv/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+
+# Claude project configuration
+.claude/
+
+# Docker files - not used for Streamlit deployment
+Dockerfile
+.dockerignore
+
+# Generated logs
+results/.docker_build*.log
+results/.goemotions.log

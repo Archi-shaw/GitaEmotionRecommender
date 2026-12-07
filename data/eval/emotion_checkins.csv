@@ -1,0 +1,57 @@
+id,text,label,tags
+e01,I am feeling anxious about my future and keep worrying about what will happen.,anxiety,plain
+e02,My heart races every time I think about the interview tomorrow.,anxiety,context
+e03,I'm so nervous about my results that I can't sleep.,anxiety,plain
+e04,What if everything goes wrong and I can't fix it?,anxiety,context
+e05,nervous,anxiety,short
+e06,I keep overthinking every small thing I said today.,anxiety,context
+e07,I am scared of losing my job.,fear,plain
+e08,I'm terrified that something bad will happen to my parents.,fear,plain
+e09,Walking home alone at night frightens me.,fear,plain
+e10,scared,fear,short
+e11,I am afraid I will fail no matter how hard I try.,fear,plain
+e12,I feel so sad since my dog died.,sadness,plain
+e13,Nothing feels meaningful anymore and I cry a lot.,sadness,context
+e14,I'm heartbroken after the breakup.,sadness,plain
+e15,I was really disappointed when I didn't get selected.,sadness,plain
+e16,I miss my grandfather so much.,sadness,context
+e17,feeling low,sadness,short
+e18,I regret how I treated my friend and feel awful about it.,sadness,context
+e19,I am angry about something that happened at work.,anger,plain
+e20,It makes me furious when people lie to me.,anger,plain
+e21,I'm so irritated with my roommate's behaviour.,anger,plain
+e22,How dare they take credit for my work!,anger,context
+e23,angry,anger,short
+e24,I hate how unfair this whole situation is.,anger,plain
+e25,I am confused about an important decision.,confusion,plain
+e26,I don't understand what I'm supposed to do with my life.,confusion,plain
+e27,Should I take the job abroad or stay near my family? I can't decide.,confusion,context
+e28,I'm torn between two paths and both seem right.,confusion,context
+e29,confused,confusion,short
+e30,I am so happy today!,joy,plain
+e31,I finally got the job I wanted and I'm thrilled.,joy,plain
+e32,I feel peaceful and content this morning.,joy,plain
+e33,Spent the day laughing with my friends. What a day.,joy,context
+e34,happy,joy,short
+e35,I am grateful for everyone who helped me this year.,gratitude,plain
+e36,Thank you so much for always being there for me.,gratitude,plain
+e37,I feel so thankful for my health and my family.,gratitude,plain
+e38,grateful,gratitude,short
+e39,What does the Gita say about duty?,neutral,plain
+e40,I went to the market and bought vegetables.,neutral,plain
+e41,Tell me about chapter two.,neutral,plain
+e42,I want to learn more about meditation.,neutral,plain
+e43,I am not angry anymore.,neutral,negation
+e44,I'm not sad at all today.,neutral,negation
+e45,I am not afraid of what comes next.,neutral,negation
+e46,I don't feel anxious about the exam anymore.,neutral,negation
+e47,I'm happy for her but also sad that she is leaving.,sadness,mixed
+e48,I'm excited about the move but nervous about starting over.,anxiety,mixed
+e49,I'm grateful for the help but still worried about money.,anxiety,mixed
+e50,I'm angry at myself and scared it will happen again.,fear,mixed
+e51,I feel overwhelmed by all my responsibilities.,stress,manual_only
+e52,There is too much pressure at work and I am burning out.,stress,manual_only
+e53,I feel lonely even when people are around me.,loneliness,manual_only
+e54,I have no one to talk to.,loneliness,manual_only
+e55,ok,neutral,short
+e56,I guess it is fine.,neutral,context

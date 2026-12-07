@@ -1,0 +1,265 @@
+experiment,qid,P@5,R@10,MRR@10,nDCG@10,top5
+Legacy: original app (Sanskrit full_text embeddings),q01,0.0,0.0,0.0,0.0,9.25 2.69 2.53 4.28 14.21
+Legacy: original app (Sanskrit full_text embeddings),q02,0.0,0.0,0.0,0.0,6.21 18.38 11.41 18.46 18.76
+Legacy: original app (Sanskrit full_text embeddings),q03,0.0,0.125,0.1,0.0318,4.28 3.34 3.19 4.22 4.38
+Legacy: original app (Sanskrit full_text embeddings),q04,0.2,0.1111,1.0,0.1066,18.66 13.19 3.21 18.65 3.1
+Legacy: original app (Sanskrit full_text embeddings),q05,0.0,0.125,0.1429,0.1386,18.72 4.28 3.21 3.19 12.20
+Legacy: original app (Sanskrit full_text embeddings),q06,0.0,0.0,0.0,0.0,10.28 12.20 7.22 18.39 4.14
+Legacy: original app (Sanskrit full_text embeddings),q07,0.0,0.1111,0.1667,0.0474,13.1 13.6 12.3 1.3 11.34
+Legacy: original app (Sanskrit full_text embeddings),q08,0.0,0.0,0.0,0.0,2.63 9.32 13.27 2.60 1.36
+Legacy: original app (Sanskrit full_text embeddings),q09,0.0,0.0,0.0,0.0,18.23 9.25 9.32 3.19 5.17
+Legacy: original app (Sanskrit full_text embeddings),q10,0.0,0.0,0.0,0.0,18.34 9.25 10.5 18.33 1.18
+Legacy: original app (Sanskrit full_text embeddings),q11,0.0,0.0,0.0,0.0,2.28 6.9 7.22 2.39 2.66
+Legacy: original app (Sanskrit full_text embeddings),q12,0.0,0.0,0.0,0.0,13.22 6.13 13.19 3.19 3.13
+Legacy: original app (Sanskrit full_text embeddings),q13,0.0,0.0,0.0,0.0,2.46 8.17 5.19 5.21 5.24
+Legacy: original app (Sanskrit full_text embeddings),q14,0.0,0.0,0.0,0.0,10.41 9.25 5.17 18.40 15.1
+Legacy: original app (Sanskrit full_text embeddings),q15,0.0,0.0,0.0,0.0,5.17 17.3 2.16 2.20 17.16
+Legacy: original app (Sanskrit full_text embeddings),q16,0.0,0.0,0.0,0.0,1.27 9.15 5.3 9.30 15.8
+Legacy: original app (Sanskrit full_text embeddings),q17,0.0,0.0,0.0,0.0,2.44 18.47 18.55 18.50 2.56
+Legacy: original app (Sanskrit full_text embeddings),q18,0.0,0.0,0.0,0.0,16.10 16.19 14.25 12.5 18.75
+Legacy: original app (Sanskrit full_text embeddings),q19,0.0,0.0,0.0,0.0,9.25 18.11 10.41 4.38 3.41
+Legacy: original app (Sanskrit full_text embeddings),q20,0.0,0.0,0.0,0.0,14.25 4.26 15.8 16.19 7.21
+Legacy: original app (Sanskrit full_text embeddings),q21,0.0,0.1111,0.1,0.0308,2.63 18.11 2.60 11.28 2.57
+Legacy: original app (Sanskrit full_text embeddings),q22,0.0,0.0,0.0,0.0,12.12 8.26 13.2 6.4 4.26
+Legacy: original app (Sanskrit full_text embeddings),q23,0.2,0.125,0.3333,0.1653,16.22 12.20 12.19 18.78 16.20
+Legacy: original app (Sanskrit full_text embeddings),q24,0.0,0.0,0.0,0.0,1.41 2.41 10.28 2.44 1.40
+Baseline: semantic search on English corpus,q01,0.0,0.0,0.0,0.0,2.52 4.42 3.2 12.11 7.25
+Baseline: semantic search on English corpus,q02,0.6,0.375,1.0,0.7782,6.26 6.35 6.34 2.56 6.33
+Baseline: semantic search on English corpus,q03,0.4,0.25,1.0,0.2754,18.66 11.24 2.40 16.19 7.14
+Baseline: semantic search on English corpus,q04,0.2,0.1111,0.3333,0.0533,2.40 12.15 18.66 11.24 2.8
+Baseline: semantic search on English corpus,q05,0.2,0.125,0.3333,0.2079,2.40 11.24 18.66 18.8 3.34
+Baseline: semantic search on English corpus,q06,0.2,0.125,1.0,0.3046,2.63 10.38 11.42 2.36 8.5
+Baseline: semantic search on English corpus,q07,0.0,0.0,0.0,0.0,18.59 2.36 3.35 3.31 2.47
+Baseline: semantic search on English corpus,q08,0.6,0.3333,1.0,0.2844,2.30 2.8 2.11 8.5 2.25
+Baseline: semantic search on English corpus,q09,0.0,0.0,0.0,0.0,6.30 16.11 2.26 12.11 11.49
+Baseline: semantic search on English corpus,q10,0.0,0.0,0.0,0.0,7.25 17.19 9.11 9.28 2.3
+Baseline: semantic search on English corpus,q11,0.0,0.1429,0.1667,0.1353,5.1 3.2 12.5 18.21 12.11
+Baseline: semantic search on English corpus,q12,0.0,0.125,0.1667,0.0434,12.20 1.42 1.43 10.10 1.44
+Baseline: semantic search on English corpus,q13,0.0,0.0,0.0,0.0,18.14 18.60 5.8 6.14 10.7
+Baseline: semantic search on English corpus,q14,0.4,0.2222,1.0,0.3951,6.30 9.4 7.12 9.29 18.52
+Baseline: semantic search on English corpus,q15,0.2,0.125,0.5,0.2623,18.52 6.30 9.28 12.15 13.11
+Baseline: semantic search on English corpus,q16,0.4,0.3333,1.0,0.3061,3.8 3.22 12.11 4.14 3.19
+Baseline: semantic search on English corpus,q17,0.0,0.1667,0.1667,0.1627,15.14 3.8 11.30 9.6 17.9
+Baseline: semantic search on English corpus,q18,0.2,0.25,0.3333,0.2232,10.10 7.17 9.26 18.27 12.20
+Baseline: semantic search on English corpus,q19,0.0,0.2222,0.1429,0.1365,5.23 7.12 18.52 6.20 11.49
+Baseline: semantic search on English corpus,q20,0.0,0.0,0.0,0.0,10.9 10.41 18.57 12.20 6.36
+Baseline: semantic search on English corpus,q21,0.6,0.5556,1.0,0.7564,2.13 2.25 2.22 2.20 2.17
+Baseline: semantic search on English corpus,q22,0.2,0.25,0.2,0.1604,12.12 6.24 18.52 6.33 6.25
+Baseline: semantic search on English corpus,q23,0.2,0.25,0.3333,0.2648,2.7 2.56 12.19 5.6 14.10
+Baseline: semantic search on English corpus,q24,0.0,0.0,0.0,0.0,13.10 3.34 5.23 14.7 16.11
+A: emotion-enriched query (predicted emotion),q01,0.0,0.1111,0.125,0.037,16.11 11.24 2.52 4.42 6.35
+A: emotion-enriched query (predicted emotion),q02,0.6,0.375,1.0,0.705,6.34 2.56 6.26 6.35 6.33
+A: emotion-enriched query (predicted emotion),q03,0.2,0.25,0.25,0.1791,11.24 16.11 11.27 2.40 12.15
+A: emotion-enriched query (predicted emotion),q04,0.0,0.0,0.0,0.0,11.24 16.11 4.10 12.15 11.27
+A: emotion-enriched query (predicted emotion),q05,0.2,0.125,0.25,0.0597,11.24 16.11 2.40 4.10 3.34
+A: emotion-enriched query (predicted emotion),q06,0.2,0.125,1.0,0.3046,2.63 14.24 16.11 2.1 16.12
+A: emotion-enriched query (predicted emotion),q07,0.2,0.4444,1.0,0.2594,2.62 2.36 3.31 18.8 18.59
+A: emotion-enriched query (predicted emotion),q08,0.6,0.4444,1.0,0.465,2.11 4.10 16.11 2.25 2.30
+A: emotion-enriched query (predicted emotion),q09,0.0,0.0,0.0,0.0,16.11 14.24 4.10 12.19 6.30
+A: emotion-enriched query (predicted emotion),q10,0.0,0.0,0.0,0.0,2.63 14.24 4.10 16.11 11.42
+A: emotion-enriched query (predicted emotion),q11,0.2,0.1429,0.5,0.2396,3.29 18.47 6.36 18.10 4.19
+A: emotion-enriched query (predicted emotion),q12,0.0,0.125,0.1667,0.0434,6.36 12.16 12.4 12.15 3.17
+A: emotion-enriched query (predicted emotion),q13,0.2,0.1667,0.2,0.1767,5.25 10.7 5.8 16.11 4.42
+A: emotion-enriched query (predicted emotion),q14,0.2,0.1111,0.5,0.1742,4.10 6.30 18.52 12.19 16.11
+A: emotion-enriched query (predicted emotion),q15,0.0,0.125,0.1111,0.1252,18.52 16.2 16.11 4.10 12.19
+A: emotion-enriched query (predicted emotion),q16,0.0,0.0,0.0,0.0,16.11 2.7 18.27 7.14 4.14
+A: emotion-enriched query (predicted emotion),q17,0.0,0.0,0.0,0.0,16.11 18.52 6.20 14.24 4.10
+A: emotion-enriched query (predicted emotion),q18,0.0,0.0,0.0,0.0,18.27 12.19 16.12 14.24 6.20
+A: emotion-enriched query (predicted emotion),q19,0.0,0.1111,0.1,0.0308,7.12 6.20 18.52 5.23 14.24
+A: emotion-enriched query (predicted emotion),q20,0.2,0.2222,0.2,0.1473,10.9 12.14 6.20 6.14 13.8
+A: emotion-enriched query (predicted emotion),q21,0.6,0.5556,1.0,0.7564,2.13 2.25 2.22 2.20 2.17
+A: emotion-enriched query (predicted emotion),q22,0.2,0.25,0.2,0.1604,12.12 6.24 18.52 6.33 6.25
+A: emotion-enriched query (predicted emotion),q23,0.0,0.25,0.1667,0.2279,2.7 2.56 5.6 12.15 4.42
+A: emotion-enriched query (predicted emotion),q24,0.0,0.0,0.0,0.0,13.10 3.34 5.23 14.7 16.11
+B: emotion-aware re-ranking (predicted emotion),q01,0.0,0.0,0.0,0.0,2.52 4.42 3.2 16.11 12.11
+B: emotion-aware re-ranking (predicted emotion),q02,0.6,0.375,1.0,0.7782,6.26 6.35 6.34 2.56 6.33
+B: emotion-aware re-ranking (predicted emotion),q03,0.4,0.25,1.0,0.2754,18.66 11.24 2.40 16.19 12.15
+B: emotion-aware re-ranking (predicted emotion),q04,0.2,0.1111,0.25,0.0459,2.40 12.15 11.24 18.66 2.30
+B: emotion-aware re-ranking (predicted emotion),q05,0.2,0.125,0.3333,0.2079,2.40 11.24 18.66 18.8 3.34
+B: emotion-aware re-ranking (predicted emotion),q06,0.2,0.125,1.0,0.3046,2.63 10.38 11.42 2.36 8.5
+B: emotion-aware re-ranking (predicted emotion),q07,0.0,0.0,0.0,0.0,18.59 2.36 3.31 3.35 2.47
+B: emotion-aware re-ranking (predicted emotion),q08,0.6,0.3333,1.0,0.2887,2.30 2.8 2.11 2.25 8.5
+B: emotion-aware re-ranking (predicted emotion),q09,0.0,0.0,0.0,0.0,6.30 16.11 2.26 11.49 4.14
+B: emotion-aware re-ranking (predicted emotion),q10,0.0,0.0,0.0,0.0,7.25 17.19 9.11 2.3 9.28
+B: emotion-aware re-ranking (predicted emotion),q11,0.2,0.1429,0.25,0.1636,5.1 3.2 12.5 18.47 18.21
+B: emotion-aware re-ranking (predicted emotion),q12,0.2,0.125,0.3333,0.0609,12.20 10.10 16.24 1.42 1.43
+B: emotion-aware re-ranking (predicted emotion),q13,0.0,0.0,0.0,0.0,18.14 18.60 3.29 10.7 6.14
+B: emotion-aware re-ranking (predicted emotion),q14,0.2,0.2222,1.0,0.3745,6.30 7.12 9.4 18.52 12.15
+B: emotion-aware re-ranking (predicted emotion),q15,0.2,0.125,0.5,0.2623,18.52 6.30 12.15 13.11 7.12
+B: emotion-aware re-ranking (predicted emotion),q16,0.2,0.3333,1.0,0.3023,3.8 3.22 12.11 2.7 4.14
+B: emotion-aware re-ranking (predicted emotion),q17,0.0,0.1667,0.125,0.1441,15.14 3.8 11.30 17.9 9.6
+B: emotion-aware re-ranking (predicted emotion),q18,0.2,0.25,0.25,0.1939,10.10 18.27 7.17 9.26 10.9
+B: emotion-aware re-ranking (predicted emotion),q19,0.0,0.2222,0.1667,0.1495,5.23 18.52 7.12 6.20 10.9
+B: emotion-aware re-ranking (predicted emotion),q20,0.0,0.0,0.0,0.0,10.9 18.57 10.41 6.36 12.20
+B: emotion-aware re-ranking (predicted emotion),q21,0.6,0.5556,1.0,0.7564,2.13 2.25 2.22 2.20 2.17
+B: emotion-aware re-ranking (predicted emotion),q22,0.2,0.25,0.2,0.1604,12.12 6.24 18.52 6.33 6.25
+B: emotion-aware re-ranking (predicted emotion),q23,0.2,0.25,0.25,0.2418,2.7 2.56 5.6 12.19 18.57
+B: emotion-aware re-ranking (predicted emotion),q24,0.0,0.0,0.0,0.0,13.10 3.34 5.23 14.7 16.11
+C: hybrid BM25 + semantic,q01,0.0,0.0,0.0,0.0,2.52 12.11 2.57 4.42 3.26
+C: hybrid BM25 + semantic,q02,0.6,0.375,1.0,0.7528,6.34 6.35 6.33 6.26 2.56
+C: hybrid BM25 + semantic,q03,0.2,0.25,0.25,0.143,9.24 4.11 3.5 18.66 9.14
+C: hybrid BM25 + semantic,q04,0.0,0.1111,0.1429,0.0355,2.40 2.34 12.15 11.36 10.34
+C: hybrid BM25 + semantic,q05,0.2,0.125,0.5,0.2623,2.40 18.66 11.24 18.8 3.5
+C: hybrid BM25 + semantic,q06,0.4,0.25,0.5,0.3444,2.33 3.37 2.63 9.31 1.28
+C: hybrid BM25 + semantic,q07,0.0,0.0,0.0,0.0,18.59 10.18 2.36 11.31 3.35
+C: hybrid BM25 + semantic,q08,0.4,0.3333,0.3333,0.1964,4.5 2.8 2.30 2.52 2.11
+C: hybrid BM25 + semantic,q09,0.0,0.0,0.0,0.0,18.37 6.25 6.30 13.30 2.70
+C: hybrid BM25 + semantic,q10,0.0,0.0,0.0,0.0,7.25 11.30 17.19 11.20 9.11
+C: hybrid BM25 + semantic,q11,0.0,0.1429,0.1111,0.1143,5.1 3.25 3.23 3.2 12.5
+C: hybrid BM25 + semantic,q12,0.0,0.0,0.0,0.0,1.43 1.42 1.44 1.40 6.41
+C: hybrid BM25 + semantic,q13,0.0,0.1667,0.1667,0.0542,18.50 18.10 5.25 18.14 18.60
+C: hybrid BM25 + semantic,q14,0.2,0.1111,0.25,0.1189,2.70 10.15 8.5 6.30 6.25
+C: hybrid BM25 + semantic,q15,0.2,0.25,0.5,0.2186,10.39 6.6 5.13 11.7 18.52
+C: hybrid BM25 + semantic,q16,0.2,0.2222,1.0,0.127,3.8 12.11 4.14 3.22 1.27
+C: hybrid BM25 + semantic,q17,0.2,0.3333,1.0,0.6196,6.16 11.42 18.52 18.39 2.24
+C: hybrid BM25 + semantic,q18,0.4,0.5,0.5,0.4268,10.10 9.26 18.27 18.65 2.49
+C: hybrid BM25 + semantic,q19,0.0,0.2222,0.1429,0.2076,5.23 16.14 11.49 7.12 18.53
+C: hybrid BM25 + semantic,q20,0.4,0.2222,0.3333,0.195,6.36 4.12 18.26 6.43 2.48
+C: hybrid BM25 + semantic,q21,0.4,0.3333,1.0,0.5503,2.13 2.25 2.17 13.28 2.20
+C: hybrid BM25 + semantic,q22,0.2,0.375,0.3333,0.1838,12.12 18.52 6.14 2.54 13.25
+C: hybrid BM25 + semantic,q23,0.4,0.25,1.0,0.5391,12.19 14.24 2.7 5.2 2.56
+C: hybrid BM25 + semantic,q24,0.0,0.0,0.0,0.0,13.10 10.10 18.8 3.34 5.26
+Keyword-only BM25 (fallback path),q01,0.0,0.1111,0.1429,0.0391,3.26 6.16 1.31 6.8 14.16
+Keyword-only BM25 (fallback path),q02,0.4,0.25,1.0,0.5478,6.34 6.33 6.35 18.31 1.47
+Keyword-only BM25 (fallback path),q03,0.0,0.0,0.0,0.0,5.7 4.11 7.21 3.33 15.15
+Keyword-only BM25 (fallback path),q04,0.0,0.0,0.0,0.0,2.34 9.26 10.10 10.28 18.23
+Keyword-only BM25 (fallback path),q05,0.0,0.125,0.125,0.1312,18.34 18.68 3.8 3.5 8.23
+Keyword-only BM25 (fallback path),q06,0.2,0.125,1.0,0.3046,3.37 6.37 2.33 9.31 4.12
+Keyword-only BM25 (fallback path),q07,0.0,0.0,0.0,0.0,3.1 10.18 11.31 2.49 3.22
+Keyword-only BM25 (fallback path),q08,0.0,0.0,0.0,0.0,4.5 2.52 2.67 3.26 2.60
+Keyword-only BM25 (fallback path),q09,0.0,0.0,0.0,0.0,13.30 18.37 7.2 6.25 4.38
+Keyword-only BM25 (fallback path),q10,0.0,0.0,0.0,0.0,14.4 18.61 6.12 11.27 11.30
+Keyword-only BM25 (fallback path),q11,0.0,0.0,0.0,0.0,3.25 18.15 2.47 4.11 2.40
+Keyword-only BM25 (fallback path),q12,0.0,0.0,0.0,0.0,1.40 1.41 1.43 6.41 18.31
+Keyword-only BM25 (fallback path),q13,0.2,0.3333,0.2,0.2248,9.15 18.50 11.25 2.49 4.42
+Keyword-only BM25 (fallback path),q14,0.0,0.0,0.0,0.0,2.70 6.39 1.14 18.37 9.34
+Keyword-only BM25 (fallback path),q15,0.2,0.125,0.5,0.0874,2.22 6.6 10.39 5.14 1.27
+Keyword-only BM25 (fallback path),q16,0.0,0.1111,0.1,0.0285,1.27 1.47 5.2 18.10 4.14
+Keyword-only BM25 (fallback path),q17,0.4,0.3333,1.0,0.6336,6.16 2.23 18.39 2.24 6.17
+Keyword-only BM25 (fallback path),q18,0.2,0.125,0.2,0.1413,11.31 3.1 2.49 3.22 9.26
+Keyword-only BM25 (fallback path),q19,0.0,0.1111,0.125,0.1009,10.42 18.53 4.7 4.8 16.14
+Keyword-only BM25 (fallback path),q20,0.2,0.1111,0.5,0.2223,1.34 2.48 15.2 18.16 10.25
+Keyword-only BM25 (fallback path),q21,0.2,0.2222,0.5,0.2943,14.15 2.13 2.25 2.17 14.14
+Keyword-only BM25 (fallback path),q22,0.2,0.125,0.3333,0.0551,2.54 12.12 6.14 6.19 18.52
+Keyword-only BM25 (fallback path),q23,0.4,0.25,0.5,0.3738,15.13 14.24 12.19 15.18 1.21
+Keyword-only BM25 (fallback path),q24,0.0,0.0,0.0,0.0,10.10 8.8 10.17 18.16 10.25
+A*: emotion-enriched query (gold emotion),q01,0.0,0.1111,0.125,0.037,16.11 11.24 2.52 4.42 6.35
+A*: emotion-enriched query (gold emotion),q02,0.6,0.375,1.0,0.705,6.34 2.56 6.26 6.35 6.33
+A*: emotion-enriched query (gold emotion),q03,0.2,0.25,0.25,0.1791,11.24 16.11 11.27 2.40 12.15
+A*: emotion-enriched query (gold emotion),q04,0.0,0.0,0.0,0.0,11.24 16.11 4.10 12.15 11.27
+A*: emotion-enriched query (gold emotion),q05,0.2,0.125,0.25,0.0597,11.24 16.11 2.40 4.10 3.34
+A*: emotion-enriched query (gold emotion),q06,0.4,0.25,1.0,0.4568,2.63 16.12 2.62 16.11 13.10
+A*: emotion-enriched query (gold emotion),q07,0.2,0.4444,1.0,0.2594,2.62 2.36 3.31 18.8 18.59
+A*: emotion-enriched query (gold emotion),q08,0.6,0.4444,1.0,0.465,2.11 4.10 16.11 2.25 2.30
+A*: emotion-enriched query (gold emotion),q09,0.0,0.0,0.0,0.0,16.11 14.24 4.10 12.19 6.30
+A*: emotion-enriched query (gold emotion),q10,0.0,0.0,0.0,0.0,2.63 14.24 4.10 16.11 11.42
+A*: emotion-enriched query (gold emotion),q11,0.2,0.1429,0.5,0.2396,3.29 18.47 6.36 18.10 4.19
+A*: emotion-enriched query (gold emotion),q12,0.0,0.125,0.1667,0.0434,6.36 12.16 12.4 12.15 3.17
+A*: emotion-enriched query (gold emotion),q13,0.2,0.1667,0.2,0.1767,5.25 10.7 5.8 16.11 4.42
+A*: emotion-enriched query (gold emotion),q14,0.2,0.1111,0.25,0.1189,13.10 13.11 2.71 6.30 2.70
+A*: emotion-enriched query (gold emotion),q15,0.0,0.125,0.1429,0.1386,13.10 13.11 18.52 2.71 16.11
+A*: emotion-enriched query (gold emotion),q16,0.4,0.2222,1.0,0.285,3.8 3.19 4.14 18.26 12.11
+A*: emotion-enriched query (gold emotion),q17,0.0,0.0,0.0,0.0,3.8 16.11 18.52 7.12 18.27
+A*: emotion-enriched query (gold emotion),q18,0.0,0.25,0.1429,0.1569,10.10 12.19 18.27 10.9 12.14
+A*: emotion-enriched query (gold emotion),q19,0.0,0.1111,0.1,0.0308,7.12 6.20 18.52 5.23 14.24
+A*: emotion-enriched query (gold emotion),q20,0.2,0.2222,0.2,0.1473,10.9 12.14 6.20 6.14 13.8
+A*: emotion-enriched query (gold emotion),q21,0.6,0.5556,1.0,0.7564,2.13 2.25 2.22 2.20 2.17
+A*: emotion-enriched query (gold emotion),q22,0.2,0.25,0.2,0.1604,12.12 6.24 18.52 6.33 6.25
+A*: emotion-enriched query (gold emotion),q23,0.2,0.25,0.3333,0.2648,2.7 2.56 12.19 5.6 14.10
+A*: emotion-enriched query (gold emotion),q24,0.0,0.125,0.1111,0.0917,16.11 13.10 16.12 3.34 5.23
+B*: emotion-aware re-ranking (gold emotion),q01,0.0,0.0,0.0,0.0,2.52 4.42 3.2 16.11 12.11
+B*: emotion-aware re-ranking (gold emotion),q02,0.6,0.375,1.0,0.7782,6.26 6.35 6.34 2.56 6.33
+B*: emotion-aware re-ranking (gold emotion),q03,0.4,0.25,1.0,0.2754,18.66 11.24 2.40 16.19 12.15
+B*: emotion-aware re-ranking (gold emotion),q04,0.2,0.1111,0.25,0.0459,2.40 12.15 11.24 18.66 2.30
+B*: emotion-aware re-ranking (gold emotion),q05,0.2,0.125,0.3333,0.2079,2.40 11.24 18.66 18.8 3.34
+B*: emotion-aware re-ranking (gold emotion),q06,0.2,0.125,1.0,0.3046,2.63 10.38 2.36 11.42 8.5
+B*: emotion-aware re-ranking (gold emotion),q07,0.0,0.0,0.0,0.0,18.59 2.36 3.31 3.35 2.47
+B*: emotion-aware re-ranking (gold emotion),q08,0.6,0.3333,1.0,0.2887,2.30 2.8 2.11 2.25 8.5
+B*: emotion-aware re-ranking (gold emotion),q09,0.0,0.0,0.0,0.0,6.30 16.11 2.26 11.49 4.14
+B*: emotion-aware re-ranking (gold emotion),q10,0.0,0.0,0.0,0.0,7.25 17.19 9.11 2.3 9.28
+B*: emotion-aware re-ranking (gold emotion),q11,0.2,0.1429,0.25,0.1636,5.1 3.2 12.5 18.47 18.21
+B*: emotion-aware re-ranking (gold emotion),q12,0.2,0.125,0.3333,0.0609,12.20 10.10 16.24 1.42 1.43
+B*: emotion-aware re-ranking (gold emotion),q13,0.0,0.0,0.0,0.0,18.14 18.60 3.29 10.7 6.14
+B*: emotion-aware re-ranking (gold emotion),q14,0.4,0.2222,1.0,0.3951,6.30 7.12 9.4 9.29 18.52
+B*: emotion-aware re-ranking (gold emotion),q15,0.2,0.125,0.5,0.2623,18.52 6.30 13.11 12.15 7.12
+B*: emotion-aware re-ranking (gold emotion),q16,0.4,0.3333,1.0,0.319,3.8 3.22 12.11 3.19 4.14
+B*: emotion-aware re-ranking (gold emotion),q17,0.0,0.1667,0.1429,0.1523,15.14 3.8 11.30 9.6 17.9
+B*: emotion-aware re-ranking (gold emotion),q18,0.2,0.25,0.3333,0.2232,10.10 7.17 9.26 18.27 12.20
+B*: emotion-aware re-ranking (gold emotion),q19,0.0,0.2222,0.1667,0.1495,5.23 18.52 7.12 6.20 10.9
+B*: emotion-aware re-ranking (gold emotion),q20,0.0,0.0,0.0,0.0,10.9 18.57 10.41 6.36 12.20
+B*: emotion-aware re-ranking (gold emotion),q21,0.6,0.5556,1.0,0.7564,2.13 2.25 2.22 2.20 2.17
+B*: emotion-aware re-ranking (gold emotion),q22,0.2,0.25,0.2,0.1604,12.12 6.24 18.52 6.33 6.25
+B*: emotion-aware re-ranking (gold emotion),q23,0.2,0.25,0.3333,0.2648,2.7 2.56 12.19 5.6 14.10
+B*: emotion-aware re-ranking (gold emotion),q24,0.0,0.0,0.0,0.0,13.10 3.34 5.23 16.11 14.7
+"Baseline, translated verses only",q01,0.0,0.0,0.0,0.0,2.52 4.42 3.2 12.11 7.25
+"Baseline, translated verses only",q02,0.6,0.375,1.0,0.7782,6.26 6.35 6.34 2.56 6.33
+"Baseline, translated verses only",q03,0.4,0.25,1.0,0.2754,18.66 11.24 2.40 16.19 7.14
+"Baseline, translated verses only",q04,0.2,0.1111,0.3333,0.0533,2.40 12.15 18.66 11.24 2.8
+"Baseline, translated verses only",q05,0.2,0.125,0.3333,0.2079,2.40 11.24 18.66 18.8 3.34
+"Baseline, translated verses only",q06,0.2,0.125,1.0,0.3046,2.63 10.38 2.36 8.5 2.33
+"Baseline, translated verses only",q07,0.0,0.0,0.0,0.0,18.59 2.36 3.35 3.31 2.47
+"Baseline, translated verses only",q08,0.6,0.3333,1.0,0.2844,2.30 2.8 2.11 8.5 2.25
+"Baseline, translated verses only",q09,0.0,0.0,0.0,0.0,6.30 2.26 12.11 11.49 4.14
+"Baseline, translated verses only",q10,0.0,0.0,0.0,0.0,7.25 17.19 9.11 9.28 2.3
+"Baseline, translated verses only",q11,0.0,0.1429,0.1667,0.1353,5.1 3.2 12.5 18.21 12.11
+"Baseline, translated verses only",q12,0.0,0.125,0.1667,0.0434,12.20 1.42 1.43 10.10 1.44
+"Baseline, translated verses only",q13,0.0,0.0,0.0,0.0,18.14 18.60 10.7 18.15 3.29
+"Baseline, translated verses only",q14,0.4,0.2222,1.0,0.3951,6.30 9.4 7.12 9.29 12.15
+"Baseline, translated verses only",q15,0.2,0.125,1.0,0.4158,6.30 9.28 12.15 7.12 10.39
+"Baseline, translated verses only",q16,0.4,0.3333,1.0,0.3061,3.8 3.22 12.11 4.14 3.19
+"Baseline, translated verses only",q17,0.0,0.1667,0.1667,0.1627,15.14 3.8 11.30 9.6 17.9
+"Baseline, translated verses only",q18,0.2,0.25,0.3333,0.2232,10.10 7.17 9.26 18.27 12.20
+"Baseline, translated verses only",q19,0.2,0.3333,0.2,0.1888,5.23 7.12 11.49 10.9 18.37
+"Baseline, translated verses only",q20,0.0,0.0,0.0,0.0,10.9 10.41 18.57 12.20 6.36
+"Baseline, translated verses only",q21,0.6,0.5556,1.0,0.7564,2.13 2.25 2.22 2.20 2.17
+"Baseline, translated verses only",q22,0.2,0.125,0.25,0.0474,12.12 6.24 6.33 6.25 18.57
+"Baseline, translated verses only",q23,0.0,0.0,0.0,0.0,2.7 2.56 5.6 14.10 18.57
+"Baseline, translated verses only",q24,0.0,0.125,0.1111,0.0917,3.34 5.23 14.7 18.27 8.5
+"B, translated verses only (app default)",q01,0.0,0.0,0.0,0.0,2.52 4.42 3.2 12.11 7.25
+"B, translated verses only (app default)",q02,0.6,0.375,1.0,0.7782,6.26 6.34 6.35 2.56 6.33
+"B, translated verses only (app default)",q03,0.4,0.25,1.0,0.2754,18.66 11.24 2.40 16.19 12.15
+"B, translated verses only (app default)",q04,0.2,0.2222,0.25,0.0768,2.40 12.15 11.24 18.66 2.30
+"B, translated verses only (app default)",q05,0.2,0.125,0.3333,0.2079,2.40 11.24 18.66 18.8 3.34
+"B, translated verses only (app default)",q06,0.2,0.125,1.0,0.3046,2.63 10.38 2.36 8.5 1.28
+"B, translated verses only (app default)",q07,0.0,0.0,0.0,0.0,18.59 2.36 3.31 3.35 2.47
+"B, translated verses only (app default)",q08,0.6,0.3333,1.0,0.2887,2.30 2.8 2.11 2.25 8.5
+"B, translated verses only (app default)",q09,0.0,0.0,0.0,0.0,6.30 2.26 11.49 4.14 7.14
+"B, translated verses only (app default)",q10,0.0,0.0,0.0,0.0,7.25 17.19 9.11 2.3 9.28
+"B, translated verses only (app default)",q11,0.2,0.1429,0.25,0.1636,5.1 3.2 12.5 18.47 18.21
+"B, translated verses only (app default)",q12,0.2,0.125,0.3333,0.0609,12.20 10.10 16.24 1.42 1.43
+"B, translated verses only (app default)",q13,0.0,0.0,0.0,0.0,18.60 18.14 3.29 10.7 18.15
+"B, translated verses only (app default)",q14,0.4,0.2222,1.0,0.383,6.30 7.12 9.4 12.15 9.29
+"B, translated verses only (app default)",q15,0.2,0.125,1.0,0.4158,6.30 12.15 7.12 9.28 10.39
+"B, translated verses only (app default)",q16,0.2,0.3333,1.0,0.3023,3.8 3.22 12.11 2.7 4.14
+"B, translated verses only (app default)",q17,0.0,0.1667,0.125,0.1441,15.14 3.8 17.9 11.30 9.6
+"B, translated verses only (app default)",q18,0.2,0.25,0.25,0.1939,10.10 18.27 7.17 9.26 10.9
+"B, translated verses only (app default)",q19,0.4,0.3333,0.25,0.2127,5.23 7.12 10.9 5.21 18.37
+"B, translated verses only (app default)",q20,0.0,0.0,0.0,0.0,10.9 18.57 10.41 6.36 12.20
+"B, translated verses only (app default)",q21,0.6,0.5556,1.0,0.7564,2.13 2.25 2.22 2.20 2.17
+"B, translated verses only (app default)",q22,0.2,0.125,0.25,0.0474,12.12 6.24 6.33 6.25 18.57
+"B, translated verses only (app default)",q23,0.0,0.0,0.0,0.0,2.7 2.56 5.6 18.57 14.10
+"B, translated verses only (app default)",q24,0.0,0.125,0.1111,0.0917,3.34 5.23 14.7 18.27 8.5
+"C, translated verses only",q01,0.0,0.0,0.0,0.0,2.52 12.11 2.57 4.42 3.26
+"C, translated verses only",q02,0.6,0.375,1.0,0.7528,6.34 6.35 6.33 6.26 2.56
+"C, translated verses only",q03,0.2,0.25,0.25,0.143,9.24 4.11 3.5 18.66 9.14
+"C, translated verses only",q04,0.0,0.1111,0.1429,0.0355,2.40 2.34 12.15 11.36 10.34
+"C, translated verses only",q05,0.2,0.125,0.5,0.2623,2.40 18.66 11.24 18.8 3.5
+"C, translated verses only",q06,0.4,0.25,0.5,0.3444,2.33 3.37 2.63 9.31 1.28
+"C, translated verses only",q07,0.0,0.0,0.0,0.0,18.59 10.18 2.36 11.31 3.35
+"C, translated verses only",q08,0.4,0.3333,0.3333,0.1964,4.5 2.8 2.30 2.52 2.11
+"C, translated verses only",q09,0.0,0.0,0.0,0.0,18.37 6.25 6.30 13.30 2.70
+"C, translated verses only",q10,0.0,0.0,0.0,0.0,7.25 11.30 17.19 11.20 9.11
+"C, translated verses only",q11,0.0,0.1429,0.1111,0.1143,5.1 3.25 3.23 3.2 12.5
+"C, translated verses only",q12,0.0,0.0,0.0,0.0,1.43 1.42 1.44 1.40 6.41
+"C, translated verses only",q13,0.0,0.1667,0.1667,0.0542,18.50 18.10 5.25 18.14 18.60
+"C, translated verses only",q14,0.2,0.1111,0.25,0.1189,2.70 10.15 8.5 6.30 6.25
+"C, translated verses only",q15,0.2,0.25,0.5,0.226,10.39 6.6 5.13 11.7 2.22
+"C, translated verses only",q16,0.2,0.2222,1.0,0.127,3.8 12.11 4.14 3.22 1.27
+"C, translated verses only",q17,0.4,0.3333,1.0,0.6536,6.16 18.39 2.24 6.17 15.14
+"C, translated verses only",q18,0.4,0.5,0.5,0.4268,10.10 9.26 18.27 18.65 2.49
+"C, translated verses only",q19,0.2,0.2222,0.2,0.2377,5.23 11.49 7.12 2.32 5.24
+"C, translated verses only",q20,0.4,0.2222,0.3333,0.195,6.36 4.12 18.26 6.43 2.48
+"C, translated verses only",q21,0.4,0.3333,1.0,0.5503,2.13 2.25 2.17 13.28 2.20
+"C, translated verses only",q22,0.0,0.125,0.1429,0.0367,12.12 2.54 13.25 6.24 6.19
+"C, translated verses only",q23,0.0,0.0,0.0,0.0,2.7 5.2 2.56 5.6 2.50
+"C, translated verses only",q24,0.0,0.0,0.0,0.0,10.10 18.8 3.34 5.26 5.23
