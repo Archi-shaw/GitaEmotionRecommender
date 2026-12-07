@@ -54,10 +54,6 @@ The original prototype (one Streamlit file) embedded the **Devanagari** `full_te
 | **Low-relevance notice** | If the best match scores below 0.25 cosine similarity (true for 10 of 12 off-topic test inputs and none of the 24 evaluation queries), the results are labelled as loosely related |
 | **Graceful degradation** | Keyword fallback for emotions and BM25 for retrieval, each clearly labelled when active |
 
-## Technology stack
-
-Python 3.12 · Streamlit 1.67 · PyTorch (CPU) · Hugging Face Transformers 5 · Sentence-Transformers 6 · NumPy · Anthropic SDK (optional) · pytest · Docker
-
 ## System architecture
 
 ```mermaid
@@ -214,63 +210,12 @@ All variables are optional; see [.env.example](.env.example). On Streamlit Cloud
 | `GITA_DISABLE_TRANSFORMER` | `0` | `1` = use the labelled keyword fallback instead of RoBERTa (low-memory hosts, tests) |
 | `HF_HUB_OFFLINE` | unset | `1` = never contact the Hugging Face Hub (models must be cached) |
 
-### Python API
 
-There is no HTTP API. The UI, the scripts and the tests all go through one service class:
 
-```python
-from src.pipeline import RecommenderService
 
-svc = RecommenderService.from_disk()            # loads corpus, index and models once
-emotion = svc.classify("I keep worrying I will fail")
-print(emotion.label, emotion.confidence, emotion.source)   # anxiety 0.4856… transformer
 
-result = svc.recommend("I keep worrying I will fail", emotion_result=emotion,
-                       manual_emotion=None, top_k=5, method="emotion_rerank")
-for rec, notes in result.items:
-    print(rec.verse.verse_id, rec.final_score, rec.semantic_similarity, rec.verse.translation[:60])
-print(result.low_relevance, result.support_message)
-```
 
-`method` is one of `emotion_rerank` (default), `semantic`, `emotion_query`, `hybrid` or `lexical`.
 
-## Reproducing the corpus, embeddings and evaluation
-
-```bash
-python scripts/build_corpus.py               # raw -> data/processed/verses.jsonl
-python scripts/generate_embeddings.py        # skips if the current index is valid; --force to rebuild
-python scripts/validate_dataset.py           # 23 checks -> results/data_validation.md
-python scripts/evaluate.py all               # all metrics -> results/
-```
-
-## Running tests
-
-```bash
-pip install -r requirements-dev.txt
-pytest                   # 86 unit, pipeline and Streamlit AppTest tests (fake models / keyword fallback)
-pytest -m integration    # 2 tests with the real downloaded models
-```
-
-## Docker
-
-```bash
-docker build -t gita-emotion-recommender .
-docker run --rm -p 8501:8501 gita-emotion-recommender
-# optional: -e ANTHROPIC_API_KEY=...   |   build with --build-arg PRELOAD_MODELS=0 for a smaller image
-```
-
-The image bakes in the pinned models, so containers start without network access. This was verified locally: the image is 3.77 GB (1.9 GB of Python/torch dependencies plus 0.6 GB of models), the container reports healthy after about 6 s, and with `HF_HUB_OFFLINE=1` it classifies and retrieves through the transformer path.
-
-## Deployment (free: Streamlit Community Cloud)
-
-Community Cloud is free with a GitHub sign-in and needs no card. Step-by-step instructions, the host comparison and troubleshooting are in **[docs/deployment.md](docs/deployment.md)**. In short:
-
-1. Sign in at share.streamlit.io with GitHub and choose **Create app**.
-2. Select repo `Archi-shaw/GitaEmotionRecommender`, branch `main`, main file `app.py`.
-3. Under *Advanced settings*, choose **Python 3.12**. The CPU-only torch wheel is pinned for 3.12.
-4. Optionally add `ANTHROPIC_API_KEY` under *Secrets*, then click Deploy.
-
-The running app measured 948 MB resident memory locally, which is under the documented ~2.7 GB per-app cap. **Status: not yet deployed.** Creating the app needs the owner's GitHub sign-in, so no live URL has been tested.
 
 ## Limitations
 
@@ -281,18 +226,7 @@ The running app measured 948 MB resident memory locally, which is under the docu
 - The relevance judgments and check-in labels are small and author-curated.
 - The translation and commentary are copyrighted by their publisher (see the provenance doc).
 
-## Roadmap
 
-| Area | Item | Status |
-|---|---|---|
-| Core | Emotion classification, semantic retrieval, emotion-aware ranking, verse presentation, grounded template notes | Done |
-| Core | Claude-generated grounded notes | Implemented and mock-tested; live API not verified |
-| Evaluation | GoEmotions + check-in metrics, retrieval metrics vs. baselines, qualitative review | Done |
-| Evaluation | Expert-reviewed relevance judgments; larger query set; significance testing | Planned |
-| Product | Saved verses (session + JSON export), Explore/search, mobile layout, opt-in history | Done |
-| Product | Persistent saves; multilingual (Hindi) support | Planned |
-| Research | Negation-aware, anxiety-focused emotion fine-tuning; stress/loneliness labels | Planned |
-| Research | Better hybrid retrieval and instruction-tuned embedders; relevance from user feedback | Planned |
 
 ## Acknowledgements
 
@@ -303,8 +237,3 @@ The running app measured 948 MB resident memory locally, which is under the docu
 ## Author
 
 **Archi Shaw**. GitHub: [@Archi-shaw](https://github.com/Archi-shaw)
-
-## License
-
-No license has been chosen for the code yet. The Bhagavad Gita translation and commentary in `data/raw/` are third-party copyrighted text included for educational use; see [docs/data_provenance.md](docs/data_provenance.md).
-# Archi-shaw-GitaEmotionRecommender
